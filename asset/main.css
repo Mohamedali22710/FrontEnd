@@ -1,7 +1,9 @@
 h1{
     color: blue;
     cursor: pointer;
+    transition: .2s;
 }
 h1:hover{
     color: red;
+    transform: translateX(10px);
 }
